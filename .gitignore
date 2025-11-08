@@ -1,0 +1,3 @@
+# Ignorar solo la carpeta de compilación generada por CMake
+build/
+.vscode/
